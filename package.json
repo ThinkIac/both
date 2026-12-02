@@ -1,0 +1,15 @@
+{
+  "name": "both",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "runtime": { "role": "module" },
+  "description": "Orquestrador JavaScript de comportamentos, bots e respostas locais.",
+  "logosDependencies": { "shell": "*", "tema": "*" },
+  "manifest": {
+    "name": "Both",
+    "iconPreset": { "pack": "lucide", "name": "Bot" },
+    "page": [{ "name": "Both", "source": "views/Index.svelte" }]
+  },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
